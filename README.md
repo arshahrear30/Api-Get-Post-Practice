@@ -1,4 +1,6 @@
-//// লগইন করলে ডেটা API-এর মাধ্যমে ডাটাবেসে পাঠালে তাকে Request বলে, আর ডাটাবেস থেকে API-এর মাধ্যমে ডেটা UI-তে এলে তাকে Response বলে।
+// লগইন করলে ডেটা API-এর মাধ্যমে ডাটাবেসে পাঠালে তাকে Request বলে, আর ডাটাবেস থেকে API-এর মাধ্যমে ডেটা UI-তে এলে তাকে Response বলে।
+//Data get করলে JSON_Decode করতে হয়।  ---- Similar g and D have gap 
+//Data send করলে JSON_Encode করতে হয়।
 
 
 A new Flutter project.
