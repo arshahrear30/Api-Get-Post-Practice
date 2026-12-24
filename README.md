@@ -1,7 +1,8 @@
 // লগইন করলে ডেটা API-এর মাধ্যমে ডাটাবেসে পাঠালে তাকে Request বলে, আর ডাটাবেস থেকে API-এর মাধ্যমে ডেটা UI-তে এলে তাকে Response বলে।
 //Data get করলে JSON_Decode করতে হয়।  ---- Similar g and D have gap 
 //Data send করলে JSON_Encode করতে হয়।
-
+//Data ডাটাবেস এ পাঠালে মানে create একাউন্ট এর ডাটার মতো data পাঠালে তখন Post মেথড ব্যবহার করি।  
+//ডাটাবেস থেকে ডাটা read করলে তখন Get মেথড ব্যবহার করি।   
 
 A new Flutter project.
 
